@@ -1,0 +1,25 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Global law-themed subtle background */
+body {
+  background-color: #0f172a; /* slate-900 base under pattern */
+  background-image: url("data:image/svg+xml;utf8,<?xml version='1.0' encoding='UTF-8'?>
+  <svg xmlns='http://www.w3.org/2000/svg' width='160' height='160' viewBox='0 0 160 160'>
+    <rect width='160' height='160' fill='none'/>
+    <g fill='none' stroke='%23eab308' stroke-opacity='0.08' stroke-width='2'>
+      <path d='M20 30 l20 0 m-10 -10 l0 20'/> <!-- small scale icon -->
+      <circle cx='80' cy='80' r='24'/> <!-- circle motif -->
+      <path d='M120 120 l16 -16 m-16 0 l16 16'/> <!-- gavel-like cross -->
+    </g>
+  </svg>");
+  background-size: 160px 160px;
+  background-attachment: scroll; /* better perf on mobile */
+}
+
+@media (min-width: 1024px) {
+  body {
+    background-attachment: fixed;
+  }
+}
